@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Справочник города Энгельс - 500 организаций</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="header-top">
+                <button onclick="showWelcome()" class="home-button">🏠 Главная</button>
+                <h1>Справочник города Энгельс</h1>
+            </div>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="#" data-section="med">🏥 Медицина</a></li>
+                    <li><a href="#" data-section="edu">🎓 Образование</a></li>
+                    <li><a href="#" data-section="shop">🛒 Торговля</a></li>
+                    <li><a href="#" data-section="food">🍕 Общепит</a></li>
+                    <li><a href="#" data-section="culture">🎭 Культура</a></li>
+                    <li><a href="#" data-section="sport">⚽ Спорт</a></li>
+                    <li><a href="#" data-section="transport">🚗 Транспорт</a></li>
+                    <li><a href="#" data-section="gov">🏛️ Власть</a></li>
+                    <li><a href="#" data-section="finance">💰 Финансы</a></li>
+                    <li><a href="#" data-section="services">🔧 Услуги</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    
+
+    <main>
+        <div class="container">
+            <div class="search-container">
+                <input type="text" id="searchInput" class="search-input" placeholder="🔍 Поиск организаций по названию или адресу...">
+                <button onclick="searchOrganizations()" class="search-button">Найти</button>
+            </div>
+            
+            <div class="section-content" id="content">
+                <div class="welcome-message">
+                    <h2>Добро пожаловать в справочник Энгельса!</h2>
+                    <p>В базе данных: <strong>100</strong> организаций города</p>
+                    <p>Выберите раздел в меню для просмотра организаций</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Справочник города Энгельс. База данных организаций.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
